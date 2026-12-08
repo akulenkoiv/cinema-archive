@@ -1,0 +1,13 @@
+
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+*.iml
+node_modules/
+dist/
+target/
+*.log
+*.bin
+report.txt
